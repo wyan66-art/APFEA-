@@ -150,6 +150,10 @@ table.vt td.mono{font-size:14px}
 footer{background:var(--dark);color:#c9cfc6;padding:44px 0 54px;font-size:14px}
 footer .f-title{font-family:"Newsreader",serif;color:#f2eee3;font-size:19px;font-weight:800}
 footer p{margin-top:10px;max-width:780px}
+
+/* watch */
+.video-wrap{position:relative;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#000}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -159,6 +163,7 @@ footer p{margin-top:10px;max-width:780px}
     <div class="brand">APFEA<small>Foundry Process Flow AI Agents</small></div>
     <nav class="nav" aria-label="Sections">
       <a href="#idea">The Idea</a>
+      <a href="#watch">Watch</a>
       <a href="#flow">Process Flow</a>
       <a href="#phases">Four Phases</a>
       <a href="#strike">Pre-Emptive Strike</a>
@@ -191,6 +196,22 @@ footer p{margin-top:10px;max-width:780px}
     <a href="#strike"><span class="ph-num c-c">THE METHOD</span><h3>Strike before tape-out</h3><p>Design to the Vt you will actually get — not the Vt<sub>0</sub> in the PDK — and prove it with corner-lot-split simulation.</p></a>
   </div>
 </div>
+
+<!-- WATCH -->
+<section id="watch" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Watch: From Spec to System Foundry Flow Agent</h2>
+      <p class="lead">Two minutes, end to end: why re-tape-outs happen, how the foundry flow agent watches all nine stages, and what pre-emptive Vt design buys you — in the foundry's PDK, across the interposer and 3D packaging, and back through the control tower.</p>
+    </div>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/XF4SI8kjgrE" title="From Spec to System Foundry Flow Agent — APFEA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="meta-line">2:14 · English narration · Demo numbers in the video are synthetic prototype data — not real silicon results.</p>
+    <p><a class="dl-btn" href="https://www.youtube.com/watch?v=XF4SI8kjgrE">Watch on YouTube ↗</a>
+    <a class="ghost-btn" href="https://github.com/wyan66-art/APFEA-">Code &amp; reports on GitHub ↗</a></p>
+  </div>
+</section>
 
 <!-- 60 SECOND IDEA -->
 <section id="idea">
